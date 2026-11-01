@@ -45,4 +45,6 @@ Android по умолчанию запрещает установку файло
 - **Размер:** ~25 МБ
 - **Требования:** Android 5.0+
 
-© Astra Browser • Лёгкий браузер для Windows и Android
+<<<-[home](https://github.com/Mushucompany/Astra-browser/wiki)
+
+> © Astra Browser • Лёгкий браузер для Windows и Android
