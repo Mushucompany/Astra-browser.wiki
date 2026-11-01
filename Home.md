@@ -43,5 +43,6 @@ My Browser — компактный браузер, который открыв�
 - [Настройка главной](Customization)
 - [Дорожная карта](Roadmap)
 - [FAQ](FAQ)
+- [Установка Astra Browser на Android](Установка Astra Browser на Android)
 
 > Версия: **6.0** • [См. дорожную карту версий](Roadmap)
